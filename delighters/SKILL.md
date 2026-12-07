@@ -1,12 +1,6 @@
 ---
 name: delighters
-description: >-
-  Aide à trouver, benchmarker, cadrer et préparer le parcours et les maquettes
-  d'un delighter (moment de delight dans un produit), ou à monter un atelier
-  delighters. Marche quel que soit le point de départ : rien, des thèmes, du
-  bench, une idée à cadrer, une idée cadrée avec parcours et maquettes à faire.
-  Usage : /delighters <sujet, parcours ou idée, optionnel>
-user_invocable: true
+description: "Aide à trouver, benchmarker, cadrer et préparer le parcours et les maquettes d'un delighter (moment de delight dans un produit), ou à monter un atelier delighters. Marche quel que soit le point de départ : rien, des thèmes, du bench, une idée à cadrer, une idée cadrée avec parcours et maquettes à faire. Usage : /delighters [sujet, parcours ou idée, optionnel]"
 ---
 
 # /delighters

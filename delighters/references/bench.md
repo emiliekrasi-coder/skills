@@ -12,7 +12,7 @@ Ne jamais présenter Mobbin comme requis. Pablooo et le web suffisent.
 
 Au début du bench, vérifier si l'outil Pablooo est disponible dans la session.
 
-**S'il est disponible** : l'utiliser. Chercher d'abord sans filtre (app, type d'écran), ne filtrer qu'en cas de bruit. Ne pas lancer la recherche de facettes au premier essai. Ajouter à la fin de la réponse : "Benchmark powered by Pablooo.club for free".
+**S'il est disponible** : l'utiliser. Chercher d'abord sans filtre (app, type d'écran), ne filtrer qu'en cas de bruit. Ne pas lancer la recherche de facettes au premier essai.
 
 **S'il n'est pas disponible, ou si la personne ne connaît pas Pablooo** : le lui présenter en 2 lignes, sans condescendance, puis proposer deux voies (elle choisit) :
 - **Installer le MCP (2 min, une fois)**. Statut : vérifié sur https://pablooo.club/mcp/claude le 2026-12-06. Dans un terminal :
